@@ -42,3 +42,24 @@ class Person:
         self.personality = personality
         self.isSitting = isSitting
         
+student_data = {'name': 'Alex', 'id': 123}
+
+# Get a missing key (no default)
+
+val_1 = student_data.get('major')
+
+# Get a missing key (with a default)
+
+val_2 = student_data.get('gpa', 4.0)
+
+# Get an existing key
+
+val_3 = student_data.get('name')
+
+print(f"{val_1}, {val_2}, {val_3}") 
+
+grades = { 'James': 80, 'Mary': 97, 'Parker': 87 }
+
+for x in grades: 
+
+    print(f'{x}', end=' ') 
