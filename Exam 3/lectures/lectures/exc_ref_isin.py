@@ -67,15 +67,15 @@ Python Exceptions
 a = [10, 20, 30]
 # print(a[10]) IndexError
 
-try:
-    print(n)
-except:
-    print("There is an Error") #prevents a crash
+#try:
+ #   print(n)
+#except:
+ #   print("There is an Error", n) #prevents a crash
 
-try:
-    print(n)
-except NameError:
-    print("NameError means something is probably undefined") # This will catch only NameErrors
+#try:
+ #   print(n)
+#except NameError:
+ #   print("NameError means something is probably undefined") # This will catch only NameErrors
 
 x = 2
 try:
